@@ -7,4 +7,32 @@
 
 ### Các bước tiến hành
 1. Cài đặt Java JDK. 
-Tiến hành cài đặt như bình thường. Sau khi cài đặt xong thì phải tạo Path Variable: JAVA_HOME đến folder chứa jdk đã cài đặt. Cách làm tại đây 
+Tiến hành cài đặt như bình thường và tạo biến môi trường: JAVA_HOME. Hướng dẫn có sẵn tại đây https://confluence.atlassian.com/doc/setting-the-java_home-variable-in-windows-8895.html
+
+2. Android SDK: Cài đặt và tải SDK Packages mới nhất. Hướng dẫn có sẵn tại đây https://developer.android.com/sdk/installing/adding-packages.html. Sau khi cài đặt xong sẽ tạo thêm biến môi trường ANDROID_HOME.
+
+3. Cài đặt Appium và chạy Appium.exe, nhấn nút Start để start appium server.
+
+4. Tạo một Android Emulator hoặc tìm một device thật để test.
+
+### Tạo một project mới
+Hướng dẫn này sử dụng IntelliJ IDEA và test trên Whatsapp.apk
+
+Từ IntelliJ, tạo một Maven Project mới.
+
+Trong pom.xml, add thêm 2 dependencies là io.appium và testNG
+
+>     <dependencies>
+>         <dependency>
+>             <groupId>io.appium</groupId>
+>             <artifactId>java-client</artifactId>
+>             <version>3.1.0</version>
+>         </dependency>
+>         <dependency>
+>             <groupId>org.testng</groupId>
+>             <artifactId>testng</artifactId>
+>             <version>6.9.6</version>
+>         </dependency>
+>     </dependencies>
+
+### Tạo một class Test cơ bản.
